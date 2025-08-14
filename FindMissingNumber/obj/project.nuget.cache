@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9ewKSVGzHS0=",
+  "success": true,
+  "projectFilePath": "C:\\private-thara\\Rep\\FindMissingNumber\\FindMissingNumber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ntharak\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.0-preview.7.25380.108\\microsoft.extensions.dependencyinjection.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\ntharak\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0-preview.7.25380.108\\microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512"
+  ],
+  "logs": []
+}
